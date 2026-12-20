@@ -232,7 +232,7 @@ export const experience = [
   {
     date: 'Apr 2025 – Present',
     title: 'IT Manager & Software Developer',
-    org: 'SOKRAB Group · Kigali, Rwanda',
+    org: 'SOKRAB Group · Kigali, Rwanda · Remote',
     points: [
       "Lead front-end development for the group's sites in Rwanda, the UAE, Saudi Arabia and China.",
       'Built training.sokrab.com as a server-rendered TypeScript app: course pages, registration, QR-code check-in and an admin dashboard.',
@@ -243,7 +243,7 @@ export const experience = [
   {
     date: '2025 – Present',
     title: 'Web & SEO Specialist',
-    org: 'SPN · Sokrab Professionals Network (Sokrab Group)',
+    org: 'SPN · Sokrab Professionals Network (Sokrab Group) · Remote',
     points: [
       'Build and customise pages for the network site, keeping layouts responsive and on brand.',
       'Optimise site structure, metadata and assets for speed and search, and apply security headers.',
