@@ -11,8 +11,8 @@ export const profile = {
 }
 
 export const stats = [
-  { value: '10+', label: 'live websites built, localised or maintained' },
-  { value: '3', label: 'languages shipped: English, Arabic (RTL) and French' },
+  { value: '15+', label: 'live websites and web apps built or maintained' },
+  { value: '13', label: 'languages served from one codebase on wayan.rw' },
   { value: '84', label: 'pages fixed to exactly one H1 in one SEO clean-up' },
   { value: '4', label: 'domains hardened with HTTP security headers' },
 ]
@@ -21,6 +21,7 @@ export const stats = [
 export const caseStudies = [
   {
     id: 'bizbridge',
+    role: 'Full-stack developer',
     title: 'SOKRAB BizBridge Rwanda',
     kind: 'Web app · Marketplace',
     tags: ['Next.js', 'React', 'TypeScript', 'Prisma', 'PostgreSQL', 'Tailwind'],
@@ -29,10 +30,13 @@ export const caseStudies = [
     work:
       'Built a full-stack marketplace in Next.js with profiles for each type of user, investment proposals, bookmarks, verification, confidentiality settings, credit-based contact requests, billing and an admin dashboard.',
     result: 'Live at bizbridgerwanda.com.',
+    image: '/images/bizbridge.jpg',
+    imageAlt: 'SOKRAB BizBridge Rwanda home page',
     link: { href: 'https://bizbridgerwanda.com', label: 'Visit bizbridgerwanda.com' },
   },
   {
     id: 'chinaarabic',
+    role: 'Developer',
     title: 'ChinaArabic.com',
     kind: 'Content platform · Arabic RTL',
     tags: ['Astro', 'TypeScript', 'RTL', 'GitHub Actions', 'Performance'],
@@ -46,27 +50,38 @@ export const caseStudies = [
     link: { href: 'https://chinaarabic.com/', label: 'Visit chinaarabic.com' },
   },
   {
-    id: 'training',
-    title: 'Sokrab Training Platform',
-    kind: 'Web app · Dashboard',
-    tags: ['React', 'JavaScript', 'REST API'],
-    problem: 'Training sessions needed a faster, more reliable way to manage participants and record attendance.',
+    id: 'stpaul',
+    role: 'Developer',
+    title: 'Collège Saint Paul School Platform',
+    kind: 'Web app · Education',
+    tags: ['React', 'TypeScript', 'Vite', 'Tailwind', 'HeroUI', 'i18n'],
+    image: '/images/college-sms.jpg',
+    imageAlt: 'Collège Saint Paul school platform sign-in page',
+    problem:
+      'The school needed one platform for students, classes, grades, attendance and communication, with five kinds of users who each need different access.',
     work:
-      'Built the React front end: an admin dashboard, participant records and QR-code check-in, with attendance status tracked through the back-end API.',
-    result: 'Attendance is recorded by QR code and followed from one dashboard.',
+      'Built a React 19 + TypeScript app with Vite, Tailwind and HeroUI: role-based sign-in for leadership, teachers, parents, students and the librarian, dashboards, attendance, grades, timetable, homework, library, messaging, notifications, admissions and an audit log, in French, English and Italian. I also built the school\'s animated public website.',
+    result: 'Public site and platform live on Vercel, with demo data ready for a PostgreSQL back end.',
+    link: { href: 'https://collegesaintpaul.vercel.app/', label: 'Visit the school website' },
   },
   {
-    id: 'stpaul',
-    title: 'Collège Saint Paul School Management System',
-    kind: 'Web app · Education',
-    tags: ['Next.js', 'React', 'Vercel'],
-    problem: 'The school needed one system for student, academic and financial records.',
+    id: 'training',
+    role: 'Developer',
+    title: 'Sokrab Training Platform',
+    kind: 'Web app · Registration & attendance',
+    tags: ['Astro', 'TypeScript', 'Node.js', 'MySQL', 'QR codes'],
+    image: '/images/training.jpg',
+    imageAlt: 'Sokrab Training home page',
+    problem:
+      'Sokrab needed one place to publish courses, take registrations, follow each trainee from application to certificate and record attendance at every session.',
     work:
-      'Built a Next.js app with student registration, academic records, grades, school finances and a separate dashboard for each user role, designed mobile-first and deployed on Vercel.',
-    result: 'Staff work from one app on phone or desktop.',
+      'Built the site and admin dashboard with Astro 5 and TypeScript on Node.js and MySQL: programme pages, validated registration, an admin pipeline that sends the right email at each step, QR-code check-in and certificate verification. Secured with sessions, CSRF checks, a strict CSP and rate limits, and covered by automated tests.',
+    result: 'Live at training.sokrab.com, handling registrations for AI, digital skills and business courses.',
+    link: { href: 'https://training.sokrab.com/', label: 'Visit training.sokrab.com' },
   },
   {
     id: 'smartsokrab',
+    role: 'Developer & SEO',
     title: 'Smart Sokrab: SEO fix and a full Arabic version',
     kind: 'Technical SEO · Arabic localisation',
     tags: ['RTL', 'SEO', 'Python', 'REST API', 'PHP'],
@@ -80,20 +95,38 @@ export const caseStudies = [
     link: { href: 'https://smartsokrab.com/ar/', label: 'View the Arabic site' },
   },
   {
-    id: 'wayan',
-    title: 'WAYAN: a French site that matches the English one',
-    kind: 'Law firm · French localisation',
-    tags: ['Localisation', 'HTML', 'CSS'],
-    image: '/images/wayan-fr.jpg',
-    imageAlt: 'WAYAN French website',
+    id: 'parker',
+    role: 'Developer & SEO manager',
+    title: 'Parker Russell UAE: one fast site in three languages',
+    kind: 'Corporate site · Rebuild & migration',
+    tags: ['Astro', 'React', 'TypeScript', 'Tailwind', 'shadcn/ui', 'RTL', 'Vercel'],
+    image: '/images/parker.jpg',
+    imageAlt: 'Parker Russell UAE home page',
     problem:
-      'A Rwandan law and advisory firm needed a French site that looked exactly like its English one, without redesigning anything.',
-    work: 'Copied the live pages and translated only the text, so layout, styling and responsiveness stayed identical.',
-    result: '28 French pages and posts live at wayan.rw/fr/.',
-    link: { href: 'https://wayan.rw/fr/', label: 'Visit wayan.rw/fr' },
+      'An audit, tax and advisory firm with four UAE offices ran its English, Arabic and Russian sites as three separate CMS installs, and could not afford to lose its search rankings in a rebuild.',
+    work:
+      'Rebuilt the site in Astro with TypeScript, Tailwind CSS and restyled shadcn/ui components, using React islands for the mobile menu, search, filters and contact form. Migrated 287 pages and posts, kept every indexed URL, managed 350+ redirects from one file, and wrote QA scripts that check headings, titles, canonicals and links on every build. Each office gets its own form mailbox, with spam protection.',
+    result: 'Live at parkerrusselluae.com in English, Arabic (RTL) and Russian, deployed on Vercel with preview builds for every change.',
+    link: { href: 'https://www.parkerrusselluae.com/', label: 'Visit parkerrusselluae.com' },
+  },
+  {
+    id: 'wayan',
+    role: 'Developer & SEO manager',
+    title: 'WAYAN: one codebase, 13 languages',
+    kind: 'Law firm · Multilingual site',
+    tags: ['Astro', 'i18n', 'RTL', 'GitHub Actions', 'Vercel'],
+    image: '/images/wayan.jpg',
+    imageAlt: 'WAYAN law firm home page',
+    problem:
+      'A Rwandan law and advisory firm needed a fast, professional site that serves clients in many languages, without the team updating each language by hand.',
+    work:
+      'Designed, built and run SEO for wayan.rw in Astro with its own design system. English is the single source: a build step generates 12 more languages from a translation memory, GitHub Actions translates only new or changed text, and service pages publish only after review. Contact and consultation forms run on a Vercel function, and per-language sitemaps and RSS are generated at build.',
+    result: 'One edit in English reaches all 13 languages in the same build, live at wayan.rw.',
+    link: { href: 'https://wayan.rw/', label: 'Visit wayan.rw' },
   },
   {
     id: 'hut',
+    role: 'Developer & SEO manager',
     title: 'The Hut Hotel: a content plan driven by search data',
     kind: 'Hospitality · SEO',
     tags: ['SEO', 'Schema', 'Search Console'],
@@ -102,6 +135,8 @@ export const caseStudies = [
     work:
       'Audited the site with Google Search Console data, fixed overlapping pages and schema issues, published a 20-article cluster on stays, dining and travel in Kigali and scheduled 12 more for Oct to Dec 2026.',
     result: 'Clear page targets, a 20-post cluster live and a quarter of content already scheduled.',
+    image: '/images/hut.jpg',
+    imageAlt: 'The Hut Hotel home page',
     link: { href: 'https://thehuthotelrwanda.com/', label: 'Visit thehuthotelrwanda.com' },
   },
 ]
@@ -136,6 +171,41 @@ export const liveSites = [
     image: '/images/sokrab-network.jpg',
   },
   {
+    name: 'Sokrab Group',
+    note: "The group's corporate site. Page improvements, content consolidation with 301 redirects and the newsletter.",
+    tag: 'Astro · SEO',
+    href: 'https://sokrab.com/',
+    image: '/images/sokrab-com.jpg',
+  },
+  {
+    name: 'Collège Saint Paul',
+    note: 'Animated public website for a school in Bukavu, with history timeline, gallery and admissions pages.',
+    tag: 'Design · Build',
+    href: 'https://collegesaintpaul.vercel.app/',
+    image: '/images/college.jpg',
+  },
+  {
+    name: 'Talc Investment',
+    note: 'Abu Dhabi investment firm site in English, Arabic (RTL) and French: 13 page types per language, hreflang and canonical tags, secure forms with file checks. Pre-launch preview.',
+    tag: 'Astro · Developer & SEO manager',
+    href: 'https://talc-website.vercel.app/en/',
+    image: '/images/talc.jpg',
+  },
+  {
+    name: 'AHEF ASBL',
+    note: 'French-language website for a Congolese non-profit that engages men and boys as partners in women\'s empowerment. Sitemap, structured data, canonical and social tags.',
+    tag: 'Astro · Developer & SEO manager',
+    href: 'https://ahefrdc.org/',
+    image: '/images/ahef.jpg',
+  },
+  {
+    name: 'RCGF Rwanda',
+    note: 'Website for a Kigali maker of precast concrete outdoor furniture. Sitemap, structured data, language tags and a keyphrase coverage audit.',
+    tag: 'Astro · Developer & SEO manager',
+    href: 'https://concretegfurniture.com/',
+    image: '/images/rcgf.jpg',
+  },
+  {
     name: 'Smart Sokrab (English)',
     note: 'Strategic advisory and IT services site for Saudi Arabia.',
     tag: 'Build · SEO',
@@ -165,7 +235,7 @@ export const experience = [
     org: 'SOKRAB Group · Kigali, Rwanda',
     points: [
       "Lead front-end development for the group's sites in Rwanda, the UAE, Saudi Arabia and China.",
-      'Built the Sokrab training platform in React, with QR-code attendance and an admin dashboard.',
+      'Built training.sokrab.com with Astro and TypeScript: course pages, registration, QR-code check-in and an admin dashboard.',
       'Ship Arabic and French versions of sites, security hardening and automated deployments.',
       'Run technical SEO and performance work, tracked in GA4 and Search Console.',
     ],
@@ -226,4 +296,25 @@ export const education = [
   { date: '2023', title: "Bachelor's Degree in Software Engineering", org: 'Adventist University of Central Africa (AUCA), Kigali' },
   { date: '2024', title: 'Certificate', org: 'Microverse' },
   { date: '', title: 'Full Stack Developer Certificate', org: 'kLab Rwanda' },
+]
+
+export const about = {
+  paragraphs: [
+    "I'm a front-end developer based in Kigali. I studied Software Engineering at the Adventist University of Central Africa (Bachelor's, 2023), then sharpened my front-end skills through Microverse (2024) and kLab Rwanda's Full Stack Developer programme.",
+    "Today I lead web development at Sokrab Group, where I build and run sites and web apps for teams in Rwanda, the UAE, Saudi Arabia and China. That work has taught me to build interfaces that load fast on slow connections, read correctly right to left, and stay easy for non-technical teams to update.",
+    "I speak English, French, Swahili, Kinyarwanda and Lingala, which helps me work closely with clients and colleagues across Africa and the Gulf.",
+  ],
+  highlights: [
+    { title: 'Component-driven UI', text: 'Reusable React and Astro components, typed with TypeScript, that keep large sites consistent.' },
+    { title: 'Multilingual & RTL', text: 'English, French and full right-to-left Arabic versions that keep the original design intact.' },
+    { title: 'Performance first', text: 'Optimised images and scripts, clean page structure and Core Web Vitals checked before launch.' },
+    { title: 'Secure delivery', text: 'Automated deployments with GitHub Actions, security headers and role-based access.' },
+  ],
+}
+
+export const process = [
+  { step: '01', title: 'Understand', text: 'Read the brief, the analytics and the current pages, and agree what success looks like.' },
+  { step: '02', title: 'Design the system', text: 'Plan layouts, components and content structure so every page shares the same building blocks.' },
+  { step: '03', title: 'Build & test', text: 'Build responsive, accessible components, connect the APIs and test on real phones and desktops.' },
+  { step: '04', title: 'Ship & improve', text: 'Deploy with backups or CI, then track Search Console and analytics and keep improving.' },
 ]
