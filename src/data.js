@@ -21,7 +21,7 @@ export const stats = [
 export const caseStudies = [
   {
     id: 'bizbridge',
-    role: 'Full-stack developer',
+    role: 'Full-stack developer (front end & back end)',
     title: 'SOKRAB BizBridge Rwanda',
     kind: 'Web app · Marketplace',
     tags: ['Next.js', 'React', 'TypeScript', 'Prisma', 'PostgreSQL', 'Tailwind'],
@@ -51,22 +51,22 @@ export const caseStudies = [
   },
   {
     id: 'stpaul',
-    role: 'Developer',
+    role: 'Full-stack developer (front end & back end)',
     title: 'Collège Saint Paul School Platform',
     kind: 'Web app · Education',
-    tags: ['React', 'TypeScript', 'Vite', 'Tailwind', 'HeroUI', 'i18n'],
+    tags: ['React', 'TypeScript', 'Tailwind', 'HeroUI', 'PostgreSQL', 'REST API', 'i18n'],
     image: '/images/college-sms.jpg',
     imageAlt: 'Collège Saint Paul school platform sign-in page',
     problem:
       'The school needed one platform for students, classes, grades, attendance and communication, with five kinds of users who each need different access.',
     work:
-      'Built a React 19 + TypeScript app with Vite, Tailwind and HeroUI: role-based sign-in for leadership, teachers, parents, students and the librarian, dashboards, attendance, grades, timetable, homework, library, messaging, notifications, admissions and an audit log, in French, English and Italian. I also built the school\'s animated public website.',
-    result: 'Public site and platform live on Vercel, with demo data ready for a PostgreSQL back end.',
+      'Built a React 19 + TypeScript app with Vite, Tailwind and HeroUI: role-based sign-in for leadership, teachers, parents, students and the librarian, dashboards, attendance, grades, timetable, homework, library, messaging, notifications, admissions and an audit log, in French, English and Italian. On the back end I built a TypeScript API on Vercel with PostgreSQL, token-based sign-in, cashier, grades and evaluations modules, SQL migrations and automated tests. I also built the school\'s animated public website.',
+    result: 'Public site and platform live on Vercel, front end and back end built by me.',
     link: { href: 'https://collegesaintpaul.vercel.app/', label: 'Visit the school website' },
   },
   {
     id: 'training',
-    role: 'Developer',
+    role: 'Full-stack developer (front end & back end)',
     title: 'Sokrab Training Platform',
     kind: 'Web app · Registration & attendance',
     tags: ['SSR', 'TypeScript', 'Node.js', 'MySQL', 'QR codes'],
@@ -75,7 +75,7 @@ export const caseStudies = [
     problem:
       'Sokrab needed one place to publish courses, take registrations, follow each trainee from application to certificate and record attendance at every session.',
     work:
-      'Built the server-rendered TypeScript front end and admin dashboard on Node.js and MySQL: programme pages, validated registration, an admin pipeline that sends the right email at each step, QR-code check-in and certificate verification. Secured with sessions, CSRF checks, a strict CSP and rate limits, and covered by automated tests.',
+      'Built both sides: the server-rendered TypeScript front end and admin dashboard, and the Node.js API and MySQL database behind them: programme pages, validated registration, an admin pipeline that sends the right email at each step, QR-code check-in and certificate verification. Secured with sessions, CSRF checks, a strict CSP and rate limits, and covered by automated tests.',
     result: 'Live at training.sokrab.com, handling registrations for AI, digital skills and business courses.',
     link: { href: 'https://training.sokrab.com/', label: 'Visit training.sokrab.com' },
   },
