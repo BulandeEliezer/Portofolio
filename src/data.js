@@ -287,7 +287,7 @@ export const experience = [
   {
     date: '2025',
     title: 'Customer Support & Digital Operations',
-    org: 'WEC Rwanda · Rogers Canada account',
+    org: 'WEC Rwanda · Rogers Canada account · Remote',
     points: ['Supported North American customers, following procedures and resolving issues accurately.'],
   },
 ]
