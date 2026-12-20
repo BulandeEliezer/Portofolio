@@ -252,7 +252,7 @@ export const experience = [
   {
     date: 'Jun 2025 – Present',
     title: 'IT Specialist',
-    org: 'Friendship-CO · Bukavu, DRC',
+    org: 'Friendship-CO · Bukavu, DRC · Remote',
     points: [
       "Maintain the organisation's website and fix technical issues on it as they come up.",
       'Support staff with the digital tools they use day to day.',
