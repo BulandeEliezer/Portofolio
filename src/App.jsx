@@ -606,7 +606,6 @@ export default function App() {
           <span>
             © {new Date().getFullYear()} {profile.name} · {profile.location}
           </span>
-          <span>Built with React and Vite. Screenshots taken from the live sites, December 2026.</span>
         </div>
       </footer>
     </>
