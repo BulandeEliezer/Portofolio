@@ -222,8 +222,8 @@ export const liveSites = [
 ]
 
 export const skills = [
-  { group: 'Front-end', items: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'Jamstack', 'HTML5', 'CSS3', 'Tailwind', 'Responsive / mobile-first', 'RTL layouts'] },
-  { group: 'Back-end & data', items: ['Node.js', 'PHP', 'Python (FastAPI)', 'PostgreSQL', 'Prisma', 'REST APIs'] },
+  { group: 'Front-end', items: ['HTML5', 'CSS3', 'JavaScript', 'TypeScript', 'React', 'Next.js', 'Tailwind', 'Responsive / mobile-first', 'API integration', 'Accessibility', 'RTL layouts'] },
+  { group: 'Back-end & data', items: ['Node.js', 'PHP', 'Python (FastAPI)', 'REST APIs', 'PostgreSQL', 'MySQL', 'Prisma', 'JWT & session auth', 'Role-based access', 'CSRF / CSP / rate limits', 'Vitest'] },
   { group: 'Performance & SEO', items: ['Core Web Vitals', 'Image optimisation', 'Schema.org', 'Search Console', 'GA4', 'Redirects'] },
   { group: 'DevOps & tools', items: ['Git', 'GitHub', 'GitHub Actions', 'Vite', 'Vercel', 'cPanel', 'Plesk', 'DNS', 'Security headers'] },
 ]
