@@ -10,7 +10,7 @@ const NAV = [
   ['contact', 'Contact'],
 ]
 
-const ROTATING = ['React apps', 'Next.js platforms', 'TypeScript UIs', 'Astro sites', 'RTL experiences']
+const ROTATING = ['React apps', 'Next.js platforms', 'TypeScript UIs', 'lightning-fast websites', 'RTL experiences']
 
 const reduceMotion = () =>
   typeof window !== 'undefined' && window.matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -285,7 +285,7 @@ function Hero() {
               {'\n  '}role: <b className="s">'Front-End Developer'</b>,
               {'\n  '}stack: [<b className="s">'React'</b>, <b className="s">'Next.js'</b>,
               {'\n          '}
-              <b className="s">'TypeScript'</b>, <b className="s">'Astro'</b>],
+              <b className="s">'TypeScript'</b>, <b className="s">'Tailwind'</b>],
               {'\n  '}languages: [<b className="s">'EN'</b>, <b className="s">'FR'</b>, <b className="s">'AR (RTL)'</b>],
               {'\n  '}focus: <b className="s">'speed, a11y, clean UI'</b>,
               {'\n  '}based: <b className="s">'Kigali, Rwanda'</b>,
@@ -310,7 +310,7 @@ function Hero() {
 }
 
 function Marquee() {
-  const items = ['React', 'Next.js', 'TypeScript', 'Astro', 'Vite', 'Tailwind', 'Node.js', 'PHP', 'PostgreSQL', 'MySQL', 'Prisma', 'GitHub Actions', 'Vercel', 'RTL', 'Core Web Vitals', 'SEO']
+  const items = ['React', 'Next.js', 'TypeScript', 'Jamstack', 'Vite', 'Tailwind', 'Node.js', 'PHP', 'PostgreSQL', 'MySQL', 'Prisma', 'GitHub Actions', 'Vercel', 'RTL', 'Core Web Vitals', 'SEO']
   return (
     <div className="marquee" aria-hidden="true">
       <div className="track">
