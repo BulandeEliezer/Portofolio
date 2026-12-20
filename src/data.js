@@ -6,6 +6,11 @@ export const profile = {
   availability: 'Available for remote work, with hours that overlap US Eastern Time',
   email: 'eliezerwilk3@gmail.com',
   phone: '+250 783 050 796',
+  phones: [
+    { n: '+250 783 050 796', c: 'RW' },
+    { n: '+243 992 038 133', c: 'DRC' },
+    { n: '+27 71 786 0960', c: 'ZA' },
+  ],
   linkedin: 'https://linkedin.com/in/buleliezer',
   github: 'https://github.com/BulandeEliezer',
 }
@@ -295,7 +300,7 @@ export const experience = [
 export const education = [
   { date: '2023', title: "Bachelor's Degree in Software Engineering", org: 'Adventist University of Central Africa (AUCA), Kigali' },
   { date: '2024', title: 'Certificate', org: 'Microverse' },
-  { date: '', title: 'Full Stack Developer Certificate', org: 'kLab Rwanda' },
+  { date: '2022', title: 'Full Stack Developer Certificate', org: 'kLab Rwanda' },
 ]
 
 export const about = {

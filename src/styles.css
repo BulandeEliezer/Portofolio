@@ -360,3 +360,75 @@ footer { border-top: 1px solid var(--line); padding: 30px 0; color: var(--muted)
 }
 
 .myrole { display: inline-block; margin: -4px 0 6px; padding: 4px 12px; border-radius: 999px; font-size: 13px; font-weight: 600; color: var(--text); background: var(--glass); border: 1px solid var(--line); }
+
+/* ---------- phones (contact) ---------- */
+.phones { list-style: none; padding: 0; margin: 18px 0 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.phones a { display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border-radius: 12px; border: 1px solid var(--line); background: var(--glass); color: var(--text); text-decoration: none; font-weight: 600; font-size: 15px; transition: transform 0.25s, border-color 0.25s; }
+.phones a:hover { transform: translateY(-3px); border-color: var(--cyan); }
+.phones .pc { font-size: 11px; font-weight: 800; letter-spacing: 1px; padding: 2px 7px; border-radius: 6px; background: var(--grad); color: #fff; }
+.contactbox .phones + .actions { margin-top: 14px; }
+
+/* ---------- header switch link ---------- */
+.navswitch { border: 1px solid var(--line); border-radius: 10px; padding: 7px 12px !important; }
+.navswitch:hover { border-color: var(--cyan); }
+
+/* ---------- ICT page ---------- */
+.ictherogrid { display: grid; grid-template-columns: 1.4fr 1fr; gap: 56px; align-items: center; position: relative; }
+.ictherogrid > * { min-width: 0; }
+.icthero h1 { margin: 0 0 18px; }
+.ictroles { list-style: none; padding: 0; margin: 0 0 22px; display: flex; flex-wrap: wrap; gap: 8px; }
+.ictroles li { padding: 7px 14px; border-radius: 10px; font-weight: 600; font-size: 15px; border: 1px solid var(--line); background: var(--glass); color: var(--text); }
+.icthero .lead { color: var(--muted); font-size: 18px; max-width: 640px; margin: 0 0 30px; }
+.ictside { display: grid; justify-items: center; gap: 22px; }
+.ictside .heroavatar { width: 160px; height: 160px; }
+.ictfacts { list-style: none; padding: 0; margin: 0; width: 100%; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.ictfacts li { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; display: grid; gap: 4px; }
+.ictfacts span { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 1.5px; font-weight: 700; }
+.ictfacts b { font-size: 15px; }
+.ictskills { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.ictskills .wide, .projgrid .wide { grid-column: 1 / -1; }
+.gicon { margin-right: 6px; }
+.secnote { color: var(--muted); font-size: 17px; max-width: 720px; margin: -18px 0 32px; }
+.projgrid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.proj { position: relative; background: var(--panel); border: 1px solid var(--line); border-radius: 22px; padding: 26px; overflow: hidden; transition: border-color 0.3s; }
+.proj::before { content: ''; position: absolute; inset: 0 0 auto 0; height: 3px; background: var(--grad); }
+.proj:hover { border-color: rgba(34, 211, 238, 0.5); }
+.projtop { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; flex-wrap: wrap; }
+.projicon { font-size: 26px; }
+.projn { font-weight: 800; color: var(--cyan); letter-spacing: 1px; }
+.proj h3 { font-size: 22px; margin-bottom: 8px; }
+.proj p { color: var(--muted); margin: 0 0 16px; }
+.projbody.split { display: grid; grid-template-columns: 1fr 1.1fr; gap: 28px; align-items: center; }
+.projbody.split > * { min-width: 0; }
+.badge { display: inline-block; font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; letter-spacing: 0.3px; }
+.badge.work { margin-left: auto; color: var(--lime); border: 1px solid currentColor; }
+.badge.completed { color: var(--lime); border: 1px solid currentColor; }
+.badge.planned { color: var(--muted); border: 1px dashed currentColor; }
+.flow { list-style: none; padding: 0; margin: 4px 0 0; display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.flow li { font-size: 13px; font-weight: 600; padding: 5px 10px; border-radius: 8px; background: rgba(37, 99, 235, 0.14); color: var(--text); }
+.flow li:not(:last-child)::after { content: '→'; margin-left: 8px; color: var(--cyan); }
+.proj.reveal.in .flow li { animation: pop 0.5s both; animation-delay: calc(var(--j) * 90ms + 300ms); }
+.netdiagram { margin: 0; }
+.netdiagram svg { width: 100%; height: auto; display: block; }
+.netdiagram figcaption { color: var(--muted); font-size: 13px; text-align: center; margin-top: 8px; }
+.nd-box { fill: var(--panel-solid); stroke: var(--cyan); stroke-width: 1.2; }
+.nd-label { fill: var(--text); font-size: 11.5px; font-weight: 700; }
+.nd-sub { fill: var(--muted); font-size: 9.5px; }
+.nd-line { fill: none; stroke: var(--line); stroke-width: 2; stroke-dasharray: 5 5; animation: dash 1.2s linear infinite; }
+.nd-pulse { fill: var(--cyan); filter: drop-shadow(0 0 4px var(--cyan)); }
+@keyframes dash { to { stroke-dashoffset: -20; } }
+.certgroup .subhead { margin-top: 8px; }
+.certgroup + .certgroup .subhead { margin-top: 40px; }
+.certs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.cert { background: var(--panel); border: 1px solid var(--line); border-radius: 18px; padding: 20px 22px; transition: transform 0.3s, border-color 0.3s; }
+.cert:hover { transform: translateY(-5px); border-color: rgba(34, 211, 238, 0.45); }
+.cert.planned { background: transparent; border-style: dashed; }
+.cert h4 { margin: 12px 0 6px; font-size: 17px; }
+.cert p { margin: 0; color: var(--muted); font-size: 14px; }
+@media (prefers-reduced-motion: reduce) { .nd-line { animation: none; } .nd-pulse { display: none; } }
+@media (max-width: 900px) {
+  .ictherogrid, .projbody.split { grid-template-columns: 1fr; }
+  .ictside { order: -1; }
+  .ictskills, .projgrid, .certs { grid-template-columns: 1fr; }
+  .badge.work { margin-left: 0; }
+}

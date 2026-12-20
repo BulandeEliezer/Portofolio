@@ -17,7 +17,7 @@ const reduceMotion = () =>
 
 /* ---------- hooks ---------- */
 
-function useReveal(dep) {
+export function useReveal(dep) {
   useEffect(() => {
     const els = document.querySelectorAll('.reveal:not(.in)')
     if (!('IntersectionObserver' in window) || reduceMotion()) {
@@ -53,14 +53,14 @@ function useScrollProgress() {
   return p
 }
 
-function useActiveSection() {
+function useActiveSection(nav) {
   const [active, setActive] = useState('')
   useEffect(() => {
     const io = new IntersectionObserver(
       (entries) => entries.forEach((e) => e.isIntersecting && setActive(e.target.id)),
       { rootMargin: '-45% 0px -50% 0px' },
     )
-    NAV.forEach(([id]) => {
+    nav.forEach(([id]) => {
       const el = document.getElementById(id)
       if (el) io.observe(el)
     })
@@ -129,7 +129,7 @@ function CountUp({ value }) {
   )
 }
 
-function Tilt({ className, children, as: Tag = 'div', ...rest }) {
+export function Tilt({ className, children, as: Tag = 'div', ...rest }) {
   const ref = useRef(null)
   const onMove = (e) => {
     if (reduceMotion()) return
@@ -185,9 +185,9 @@ function ThemeToggle() {
 
 /* ---------- sections ---------- */
 
-function Header() {
+export function Header({ nav = NAV, extra = ['/ict', 'ICT & IT'], cta = 'Hire me', subject = '' }) {
   const [open, setOpen] = useState(false)
-  const active = useActiveSection()
+  const active = useActiveSection(nav)
   const progress = useScrollProgress()
   return (
     <header className="nav">
@@ -206,13 +206,18 @@ function Header() {
           <span className="sr">Menu</span>
         </button>
         <nav id="navlinks" className={open ? 'open' : ''}>
-          {NAV.map(([id, label]) => (
+          {nav.map(([id, label]) => (
             <a key={id} href={`#${id}`} className={active === id ? 'active' : ''} onClick={() => setOpen(false)}>
               {label}
             </a>
           ))}
-          <a className="navcta" href={`mailto:${profile.email}`}>
-            Hire me
+          {extra && (
+            <a className="navswitch" href={extra[0]}>
+              {extra[1]}
+            </a>
+          )}
+          <a className="navcta" href={`mailto:${profile.email}${subject}`}>
+            {cta}
           </a>
         </nav>
         </div>
@@ -325,7 +330,7 @@ function Marquee() {
   )
 }
 
-function SecHead({ eyebrow, title }) {
+export function SecHead({ eyebrow, title }) {
   return (
     <div className="sechead reveal">
       <p className="eyebrow">{eyebrow}</p>
@@ -512,7 +517,7 @@ function Skills() {
   )
 }
 
-function Timeline({ items }) {
+export function Timeline({ items }) {
   return (
     <div className="timeline">
       {items.map((r, i) => (
@@ -571,10 +576,16 @@ function Contact() {
             <a className="btn ghost" href={profile.github} target="_blank" rel="noreferrer">
               GitHub ↗
             </a>
-            <a className="btn ghost" href={`tel:${profile.phone.replace(/\s/g, '')}`}>
-              {profile.phone}
-            </a>
           </div>
+          <ul className="phones">
+            {profile.phones.map((p) => (
+              <li key={p.n}>
+                <a href={`tel:${p.n.replace(/\s/g, '')}`}>
+                  <span className="pc">{p.c}</span> {p.n}
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </section>
